@@ -1,0 +1,10 @@
+{
+  "appId": "com.neonstriker.game2d",
+  "appName": "Neon Striker 2D",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "scrollEnabled": false
+  }
+}
